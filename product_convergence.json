@@ -1,0 +1,16 @@
+{
+  "repo": "awake-differently",
+  "entrypoints": [],
+  "smoke_targets": [
+    "scripts/product_convergence_gate.py",
+    "scripts/quality_gate.py"
+  ],
+  "known_external_reference_files": [
+    "SKILL.md",
+    "scripts/model_router.py",
+    "scripts/product_convergence_gate.py",
+    "scripts/quality_gate.py",
+    "scripts/workflow_engine.py"
+  ],
+  "policy": "External/fusion references are allowed only when explicitly reviewed here; new fusion work must add a smoke target or entrypoint wiring."
+}
