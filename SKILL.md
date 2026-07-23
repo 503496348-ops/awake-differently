@@ -178,21 +178,23 @@ python3 init_digital_human.py --name "你的名字" --input chat_export.json --p
 
 ```bash
 # 方案1：作为独立技能安装（推荐）
-~/.hermes/skills/awake-differently/
+# 以当前 Hermes profile 的 skills 目录为例：
+#   $HERMES_HOME/skills/awake-differently/
+# 或仓库作为 skill 源目录直接使用
 
 # 方案2：作为项目仓库安装
-~/projects/awake-differently/
+#   ~/projects/awake-differently/
 ```
 
 ### 避免冲突
 
-- **不要**安装在 `~/.hermes/skills/` 的子目录中（会和其他技能冲突）
+- **不要**安装在 skills 根下与其它技能同名的嵌套路径中（会和其他技能冲突）
 - **不要**覆盖现有的 `persona.md` 或 `work.md` 文件
 - 安装前检查是否有同名文件：
 
 ```bash
-# 检查是否有冲突
-ls ~/.hermes/skills/ | grep -i "persona\|work\|distillation"
+# 检查是否有冲突（按实际 skills 根目录替换）
+ls "${HERMES_HOME:-$HOME/.hermes}/skills" | grep -i "persona\|work\|distillation"
 ```
 
 ---
