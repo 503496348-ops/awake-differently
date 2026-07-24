@@ -1,6 +1,10 @@
 ---
 name: awake-differently
 description: "别样觉醒身份蒸馏 — 聊天导入、人格分析、数字分身构建、质量门禁"
+license: MIT
+metadata:
+  author: 503496348-ops
+  version: 1.0.0
 triggers:
   - "身份蒸馏"
   - "数字分身"
