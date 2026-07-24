@@ -3,7 +3,7 @@
 import argparse, json, sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
-def cmd_import(args):
+def cmd_import(args) -> None:
     """Import chat data for persona analysis."""
     from scripts.chat_importer import ChatImporter
     importer = ChatImporter()
@@ -13,7 +13,7 @@ def cmd_import(args):
         "status": "importing"
     }, ensure_ascii=False, indent=2))
 
-def cmd_analyze(args):
+def cmd_analyze(args) -> None:
     """Analyze persona from imported data."""
     from scripts.persona_fidelity import PersonaFidelity
     fidelity = PersonaFidelity()
@@ -23,7 +23,7 @@ def cmd_analyze(args):
         "status": "analyzing"
     }, ensure_ascii=False, indent=2))
 
-def cmd_build(args):
+def cmd_build(args) -> None:
     """Build digital avatar."""
     from scripts.digital_avatar import DigitalAvatar
     avatar = DigitalAvatar()
@@ -33,7 +33,7 @@ def cmd_build(args):
         "status": "building"
     }, ensure_ascii=False, indent=2))
 
-def cmd_quality(args):
+def cmd_quality(args) -> None:
     """Run quality gate check."""
     from scripts.quality_gate import QualityGate
     gate = QualityGate()
@@ -43,7 +43,7 @@ def cmd_quality(args):
         "status": "checking"
     }, ensure_ascii=False, indent=2))
 
-def cmd_info(args):
+def cmd_info(args) -> None:
     """Show product info."""
     scripts_dir = os.path.join(os.path.dirname(__file__))
     scripts = [f for f in os.listdir(scripts_dir) if f.endswith('.py') and not f.startswith('__') and f != 'cli.py']
@@ -54,7 +54,7 @@ def cmd_info(args):
         "status": "ok"
     }, ensure_ascii=False, indent=2))
 
-def main():
+def main() -> None:
     p = argparse.ArgumentParser(description='Awake Differently 别样觉醒身份蒸馏工具')
     sub = p.add_subparsers(dest='command')
 
