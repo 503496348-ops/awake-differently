@@ -1,18 +1,23 @@
 ---
 name: awake-differently
-description: "别样觉醒身份蒸馏 — 聊天导入、人格分析、数字分身构建、质量门禁"
+description: "\u522B\u6837\u89C9\u9192\u8EAB\u4EFD\u84B8\u998F \u2014 \u804A\u5929\
+  \u5BFC\u5165\u3001\u4EBA\u683C\u5206\u6790\u3001\u6570\u5B57\u5206\u8EAB\u6784\u5EFA\
+  \u3001\u8D28\u91CF\u95E8\u7981"
 license: MIT
 metadata:
   author: 503496348-ops
   version: 1.0.0
-triggers:
-  - "身份蒸馏"
-  - "数字分身"
-  - "人格分析"
-  - "聊天导入"
-  - "avatar"
-  - "persona"
+  triggers:
+  - "\u8EAB\u4EFD\u84B8\u998F"
+  - "\u6570\u5B57\u5206\u8EAB"
+  - "\u4EBA\u683C\u5206\u6790"
+  - "\u804A\u5929\u5BFC\u5165"
+  - avatar
+  - persona
+  governance_migrated_keys:
+  - triggers
 ---
+
 
 # Awake Differently — 别样觉醒身份蒸馏
 
